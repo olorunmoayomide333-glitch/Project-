@@ -1,0 +1,54 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  background-color: black;
+  
+}
+.go{
+  background: hsl(0, 0%, 8%);
+  height: 600px;
+  width: 300px;
+  margin-left: 30px;
+  margin-top: 50px;
+  border-radius: 30px;
+}
+.me{
+  height: 90px;
+  width: 90px;
+  border-radius: 50%;
+  margin-left: 105px;
+  margin-top: 25px;
+}
+h2{
+  color: white;
+  text-align: center;
+  margin-top: 20px;
+}
+h5{
+  color: hsl(74,94%,75%);
+  text-align: center;
+  margin-top: 10px;
+}
+.you{
+  color: whitesmoke;
+  margin-top: 30px;
+}
+button{
+  height: 40px;
+  width: 250px;
+  margin-left: 25px;
+  border: none;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+.day:hover{
+  background-color: green ;
+}
+.day{
+  background-color: black;
+color: white;
+  
+}
